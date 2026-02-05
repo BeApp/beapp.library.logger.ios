@@ -4,9 +4,25 @@
 
 This Pod allows you to centralize the logs of your app, and distribute them wherever you want, thanks to an Appender system
 
-To run the example project, clone the repo, and run `pod install` from the Example directory first.
+To run the example project, open `Example/BeappLogger.xcodeproj` and build. The project pulls the package via Swift Package Manager.
 
 ## Installation
+
+### Swift Package Manager
+
+In Xcode, add a package dependency with:
+
+```
+https://github.com/BeApp/beapp.library.logger.ios.git
+```
+
+Or add it to your `Package.swift`:
+
+```
+.package(url: "https://github.com/BeApp/beapp.library.logger.ios.git", from: "0.4.0")
+```
+
+### CocoaPods
 
 To install it, simply add the following line to your Podfile:
 

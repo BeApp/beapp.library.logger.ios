@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
     s.source           = { :git => 'https://github.com/BeApp/beapp.library.logger.ios.git', :tag => s.version.to_s }
     
     s.ios.deployment_target = '10.0'
-    s.source_files = 'BeappLogger/Classes/**/*'
+    s.source_files = 'Sources/BeappLogger/**/*'
     s.swift_version = '5.3.2'
     
     s.frameworks = 'Foundation'
@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
     s.default_subspec = 'Log'
     
     s.subspec 'Log' do |log|
-        log.source_files = 'BeappLogger/Classes/**/*'
+        log.source_files = 'Sources/BeappLogger/**/*'
     end
     
 end
