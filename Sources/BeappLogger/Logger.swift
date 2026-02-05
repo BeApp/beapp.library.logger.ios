@@ -39,7 +39,7 @@ public class Logger {
 	
 	/// init the Logger with the Default Appender (see PrintAppender)
 	public static func build() {
-        if #available(iOS 14.0, *) {
+        if #available(iOS 14.0, macOS 11.0, *) {
             Logger.shared = Logger(loggers: [OSLoggerAppender()])
         } else {
             Logger.shared = Logger(loggers: [PrintAppender()])
